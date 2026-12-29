@@ -1,0 +1,3 @@
+# Verification
+
+Run npm test for all 5,461 finite ASCII line sequences and known multibyte/BOM plus malformed UTF-8, control bytes, type and 32KiB boundaries; all 65,536 two-byte sequences checked against independent ASCII/UTF-8 range classification. Browser fixture uses native File chooser with synthetic buffers only, verifies exact name, bytes, lines, literal textContent and zero child elements, actual accept and single-file properties, wrong type and binary rejections, exact size and oversized, native reset, keyboard sample, touch picker, archive, all routes/art, strict overflow/motion and local GET only. Eight journeys across 320,390,768,1280 and reduced/normal motion. Hosted results only after actual successful workflows.
